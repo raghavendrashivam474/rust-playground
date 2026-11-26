@@ -1,0 +1,8 @@
+[package]
+name = "math_3d_studio"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.37.0"
+meval = "0.2.0"
