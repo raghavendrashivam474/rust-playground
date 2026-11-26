@@ -1,37 +1,53 @@
+﻿# ==========================================
 # Rust build artifacts
+# ==========================================
 target/
+**/target/
+debug/
 
-# IDE
+# ==========================================
+# Rust tooling
+# ==========================================
+**/*.rs.bk
+*.pdb
+rustc-ice-*.txt
+**/mutants.out*/
+
+# ==========================================
+# IDE and editors
+# ==========================================
 .vscode/
 .idea/
 
-# OS
+# ==========================================
+# OS files
+# ==========================================
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Temporary files
-*.tmp
-*.log
-
+# ==========================================
 # Environment secrets
+# ==========================================
 .env
 .env.*
 !.env.example
-# Rust build artifacts
-**/target/
-
-# Environment and secrets
 **/.env
 **/.env.*
 !**/.env.example
 
-# Runtime and generated test data
+# ==========================================
+# Generated test data
+# ==========================================
 rust_stego/cover.png
 rust_stego/secret.png
 rust_stego/extracted_message.txt
 todo_cli/tasks.txt
 
-# Temporary files
+# ==========================================
+# Temporary files and logs
+# ==========================================
+*.tmp
+*.log
 **/*.tmp
 **/*.log
